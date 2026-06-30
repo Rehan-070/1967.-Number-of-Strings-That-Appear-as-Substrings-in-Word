@@ -1,0 +1,1 @@
+Two Simple approaches 
